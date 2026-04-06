@@ -1,87 +1,92 @@
 post_id,title,category,score,num_comments,author,collected_at
-47648828,"Eight years of wanting, three months of building with AI",technology,134,23,brilee,2026-04-05 21:40:30
-47647455,"A Claude Code skill that makes Claude talk like a caveman, cutting token use",technology,344,215,tosh,2026-04-05 21:40:31
-47650569,"Microsoft terms say Copilot is for entertainment purposes only, not serious use",technology,27,2,jatins,2026-04-05 21:40:32
-47649117,Someone at BrowserStack Is Leaking Users' Email Address,technology,258,67,m_km,2026-04-05 21:40:34
-47640728,Show HN: A game where you build a GPU,technology,857,171,Jaso1024,2026-04-05 21:40:40
-47649811,"Japanese, French and Omani Vessels Cross Strait of Hormuz",technology,82,58,vrganj,2026-04-05 21:40:41
-47645432,Introduction to Computer Music (2009) [pdf],technology,194,60,luu,2026-04-05 21:40:49
-47640875,"LLM Wiki – example of an ""idea file""",technology,254,77,tamnd,2026-04-05 21:40:58
-47587089,"Zml-smi: universal monitoring tool for GPUs, TPUs and NPUs",technology,69,11,steeve,2026-04-05 21:41:02
-47639779,"Show HN: sllm – Split a GPU node with other developers, unlimited tokens",technology,171,85,jrandolf,2026-04-05 21:41:10
-47640380,Apple approves driver that lets Nvidia eGPUs work with Arm Macs,technology,465,210,naves,2026-04-05 21:41:15
-47637757,Embarrassingly simple self-distillation improves code generation,technology,622,187,Anon84,2026-04-05 21:41:16
-47648529,Right to repair: Why the US military can't fix much of its own equipment,technology,15,4,scythe,2026-04-05 21:41:18
-47633396,Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw,technology,1060,803,firloop,2026-04-05 21:41:19
-47645468,Writing Lisp is AI resistant and I'm sad,technology,73,79,djha-skin,2026-04-05 21:41:20
-47650022,Banray.eu: Raising awareness of the terrible idea that is always-on AI glasses,technology,23,7,ChrisArchitect,2026-04-05 21:41:23
-47590230,Costco sued for seeking refunds on tariffs customers paid,technology,78,68,AdmiralAsshat,2026-04-05 21:41:30
-47606244,Training mRNA Language Models Across 25 Species for $165,technology,144,33,maziyar,2026-04-05 21:41:32
-47648226,SpaceX and OpenAI: The Mega IPO Grift [video],technology,14,6,throw0101c,2026-04-05 21:41:37
-47610593,Elizabeth I's Manuscript of Pierre Boaistuau's Histoires Prodigieuses (1559),technology,5,1,benbreen,2026-04-05 21:41:39
-47633855,Claude Code Found a Linux Vulnerability Hidden for 23 Years,technology,403,254,eichin,2026-04-05 21:41:43
-47641788,Iranian missile blitz takes down AWS data centers in Bahrain and Dubai,technology,174,151,lschueller,2026-04-05 21:41:51
-47647788,The threat is comfortable drift toward not understanding what you're doing,worldnews,519,377,zaikunzhang,2026-04-05 21:42:03
-47645817,How Pope Leo is pushing back on divine justification of war,worldnews,52,33,1659447091,2026-04-05 21:43:19
-47644934,"Delve claiming that whistleblower was part of a ""targeted cyberattack""",worldnews,5,2,rrvsh,2026-04-05 21:44:05
-47615002,Qwen3.6-Plus: Towards real world agents,worldnews,587,208,pretext,2026-04-05 21:45:02
-47596739,Mercor says it was hit by cyberattack tied to compromise LiteLLM,worldnews,150,45,jackson-mcd,2026-04-05 21:45:18
-47616157,Software never had a soul,worldnews,20,17,firloop,2026-04-05 21:46:03
-47627419,The Axios supply chain attack used individually targeted social engineering,worldnews,46,11,cmitsakis,2026-04-05 21:46:32
-47625311,Bun: cgroup-aware AvailableParallelism / HardwareConcurrency on Linux,worldnews,44,24,tosh,2026-04-05 21:47:03
-47615756,Renewables reached nearly 50% of global electricity capacity last year,worldnews,296,148,Growtika,2026-04-05 21:47:29
-47648177,China Edges Past U.S. in Global Approval Ratings,worldnews,5,0,KnuthIsGod,2026-04-05 21:48:17
-47645696,Towards end-to-end automation of AI research,worldnews,6,0,hardmaru,2026-04-05 21:48:18
-47624317,New Rowhammer attacks give complete control of machines running Nvidia GPUs,worldnews,132,10,01-_-,2026-04-05 21:48:21
-47617217,Show HN: I tested 15 free AI models at building real software on a $25/year VPS,worldnews,36,7,j0rg3,2026-04-05 21:48:54
-47618221,The Australian government has announced gambling advertising reforms,worldnews,133,101,gostsamo,2026-04-05 21:49:13
-47633734,ENiGMA½ BBS Software,worldnews,10,1,NuSkooler,2026-04-05 21:49:36
-47601310,"Iran war sparks renewables boom as Europeans rush to buy solar, heat pumps, EVs",worldnews,86,120,vrganj,2026-04-05 21:52:14
-47625860,Ubuntu now has higher system hardware requirements than Windows 11,worldnews,24,10,bundie,2026-04-05 21:52:42
-47620426,Amazon data center in Bahrain attacked by Iranian Revolutionary Guards,worldnews,25,5,topherPedersen,2026-04-05 21:52:55
-47615058,Old code never dies: why legacy software is often safer than new code,worldnews,6,0,speckx,2026-04-05 21:52:57
-47613668,Show HN: Abject: the first self-aware object runtime,worldnews,10,3,mempko,2026-04-05 21:53:07
-47608080,Show HN: 65k AI voters predict UK local elections with 75% accuracy,worldnews,9,9,JasonDuke,2026-04-05 21:53:13
-47592113,"Jami – free/libre, end-to-end encrypted, and private communication software",worldnews,44,4,smartmic,2026-04-05 21:53:23
-47644726,"Power-washing, pool-cleaning and mowing – playing games about mundane jobs",sports,16,3,andsoitis,2026-04-05 21:54:46
-47639727,"When legal sports betting surges, so do Americans' financial problems",sports,210,137,pseudolus,2026-04-05 21:54:48
-47641615,Sopwith – 1984 Game (2000),sports,96,42,elvis70,2026-04-05 21:55:07
-47633676,"Extra usage credit for Pro, Max, and Team plans",sports,64,61,angst,2026-04-05 21:55:36
-47609564,Steam on Linux Use Skyrocketed Above 5% in March,sports,781,365,hkmaxpro,2026-04-05 21:56:12
-47642552,Nandgame – Build a Computer from Scratch,sports,5,0,Vortigaunt,2026-04-05 21:57:00
-47623053,"Show HN: Minimal Brain Teaser Web Game (Handcrafted, No AI)",sports,25,14,arttaboi,2026-04-05 21:59:01
-47632901,Sandbox Strategy Game for AI,sports,6,0,Stefan_Golas,2026-04-05 21:59:10
-47602986,Show HN: Real-time dashboard for Claude Code agent teams,sports,76,29,simple10,2026-04-05 22:00:13
-47621557,Show HN: SkiFlee (an HTML5 game),sports,8,9,BSTRhino,2026-04-05 22:01:57
-47648404,My Google Workspace account suspension,science,196,88,zenincognito,2026-04-05 22:02:35
-47611993,VR Realizes the Cyberspace Metaphor,science,15,15,dryadin,2026-04-05 22:03:28
-47629485,A case study in testing with 100+ Claude agents in parallel,science,55,48,thejash,2026-04-05 22:04:44
-47645926,The Spaceballs sequel will be released in April next year,science,7,0,WaitWaitWha,2026-04-05 22:05:27
-47604155,SpaceX files to go public,science,397,574,nutjob2,2026-04-05 22:05:49
-47645240,SpaceX Pushes Back Crucial Starship Test Launch,science,12,8,bookmtn,2026-04-05 22:06:03
-47632504,"""Cognitive surrender"" leads AI users to abandon logical thinking, research finds",science,96,39,Bender,2026-04-05 22:06:09
-47588349,GitHub Monaspace Case Study,science,146,50,homebrewer,2026-04-05 22:07:24
-47607394,SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025),science,40,6,ruevs,2026-04-05 22:07:41
-47624879,Switzerland hosts 'CERN of semiconductor research',science,34,6,teleforce,2026-04-05 22:09:25
-47609883,"Salomi, a research repo on extreme low-bit transformer quantization",science,12,4,Edward9055,2026-04-05 22:10:56
-47630141,Quantum computer researchers: Bitcoin encryption breakable in a few years,science,15,7,croes,2026-04-05 22:10:59
-47609725,Show HN: NASA Artemis II Mission Timeline Tracker,science,93,17,AustinDev,2026-04-05 22:11:14
-47646504,Show HN: OsintRadar – Curated directory for osint tools,entertainment,48,5,lexalizer,2026-04-05 22:11:59
-47642601,Show HN: M. C. Escher spiral in WebGL inspired by 3Blue1Brown,entertainment,139,21,laszlokorte,2026-04-05 22:12:04
-47639303,"Show HN: I made open source, zero power PCB hackathon badges",entertainment,146,15,kaipereira,2026-04-05 22:12:05
-47613118,Show HN: I built a small app for FSI German Course,entertainment,45,13,syedmsawaid,2026-04-05 22:12:06
-47645025,"Show HN: Contrapunk – Real-time counterpoint harmony from guitar input, in Rust",entertainment,82,37,waveywaves,2026-04-05 22:12:24
-47639567,Show HN: TurboQuant-WASM – Google's vector quantization in the browser,entertainment,157,6,teamchong,2026-04-05 22:12:54
-47625952,Show HN: I built a frontpage for personal blogs,entertainment,764,192,ramkarthikk,2026-04-05 22:12:55
-47624645,Show HN: Apfel – The free AI already on your Mac,entertainment,721,147,franze,2026-04-05 22:13:05
-47638147,"Show HN: Pluck – Copy any UI from any website, paste it into AI coding tools",entertainment,18,17,bring-shrubbery,2026-04-05 22:13:22
-47633947,The FAA’s flight restriction for drones is an attempt to criminalize filming ICE,entertainment,536,183,detaro,2026-04-05 22:13:25
-47642275,"Netflix must refund customers for years of price hikes, Italian court rules",entertainment,60,6,xbmcuser,2026-04-05 22:13:29
-47640770,Show HN: DocMason – Agent Knowledge Base for local complex office files,entertainment,9,0,Jet_Xu,2026-04-05 22:13:54
-47626598,Show HN: ctx – an Agentic Development Environment (ADE),entertainment,50,52,luca-ctx,2026-04-05 22:14:12
-47638532,"Show HN: Ownscribe – local meeting transcription, summarization and search",entertainment,13,0,paberr,2026-04-05 22:14:13
-47635033,Show HN: Travel Hacking Toolkit – Points search and trip planning with AI,entertainment,92,37,borski,2026-04-05 22:14:17
-47630109,Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M,entertainment,190,75,MaximilianEmel,2026-04-05 22:14:18
-47643637,Show HN: Dev Personality Test,entertainment,7,3,4m1rk,2026-04-05 22:14:31
-47606560,"Show HN: Dull – Instagram Without Reels, YouTube Without Shorts (iOS)",entertainment,152,117,kasparnoor,2026-04-05 22:14:38
-47645976,AI that copied musical artist files copyright claim against artist [updated],entertainment,62,15,josephcsible,2026-04-05 22:14:42
+47663147,Launch HN: Freestyle: Sandboxes for AI Coding Agents,technology,62,25,benswerd,2026-04-06 23:40:58
+47660925,Claude Code is unusable for complex engineering tasks with the Feb updates,technology,324,219,StanAngeloff,2026-04-06 23:41:05
+47655408,Show HN: I built a tiny LLM to demystify how language models work,technology,777,119,armanified,2026-04-06 23:41:10
+47664205,Adobe modifies hosts file to detect whether Creative Cloud is installed,technology,39,11,rglullis,2026-04-06 23:41:11
+47658146,France pulls last gold held in US for $15B gain,technology,486,264,teleforce,2026-04-06 23:41:19
+47652007,"Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",technology,224,26,karimf,2026-04-06 23:41:21
+47656981,"Drop, formerly Massdrop, ends most collaborations and rebrands under Corsair",technology,110,54,stevebmark,2026-04-06 23:41:25
+47651540,Running Gemma 4 locally with LM Studio's new headless CLI and Claude Code,technology,372,92,vbtechguy,2026-04-06 23:41:26
+47655367,"Show HN: Gemma Gem – AI model embedded in a browser – no API keys, no cloud",technology,136,18,ikessler,2026-04-06 23:41:29
+47655466,Employers use your personal data to figure out the lowest salary you'll accept,technology,393,248,thisislife2,2026-04-06 23:41:33
+47648828,"Eight years of wanting, three months of building with AI",technology,883,278,brilee,2026-04-06 23:41:39
+47650312,A tail-call interpreter in (nightly) Rust,technology,184,49,g0xA52A2A,2026-04-06 23:41:41
+47649742,Nanocode: The best Claude Code that $200 can buy in pure JAX on TPUs,technology,200,27,desideratum,2026-04-06 23:41:45
+47656659,Media scraper Gallery-dl is moving to Codeberg after receiving a DMCA notice,technology,189,59,MoltenMonster,2026-04-06 23:41:56
+47640728,Show HN: A game where you build a GPU,technology,937,181,Jaso1024,2026-04-06 23:41:58
+47661065,"The Team Behind a Pro-Iran, Lego-Themed Viral-Video Campaign",technology,72,85,tantalor,2026-04-06 23:42:07
+47640380,Apple approves driver that lets Nvidia eGPUs work with Arm Macs,technology,518,233,naves,2026-04-06 23:42:10
+47661231,When Virality Is the Message: The New Age of AI Propaganda,technology,54,51,virgildotcodes,2026-04-06 23:42:14
+47651479,From birds to brains: My path to the fusiform face area (2024),technology,39,0,everbody,2026-04-06 23:42:16
+47655058,OpenAI's fall from grace as investors race to Anthropic,technology,196,134,1vuio0pswjnm7,2026-04-06 23:42:18
+47652549,Iran's IRGC Publishes Satellite Imagery of OpenAI's $30B Stargate Datacenter,technology,63,33,alvivanco,2026-04-06 23:42:19
+47656335,Does coding with LLMs mean more microservices?,technology,56,60,jer0me,2026-04-06 23:42:24
+47633396,Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw,technology,1084,825,firloop,2026-04-06 23:42:25
+47658388,NIMBY Rails,technology,36,4,altilunium,2026-04-06 23:42:28
+47637757,Embarrassingly simple self-distillation improves code generation,technology,646,198,Anon84,2026-04-06 23:42:39
+47660954,"Germany Doxes ""UNKN,"" Head of RU Ransomware Gangs REvil, GandCrab",worldnews,176,74,Bender,2026-04-06 23:42:43
+47662945,Show HN: GovAuctions lets you browse government auctions at once,worldnews,13,12,player_piano,2026-04-06 23:42:57
+47664308,JPMorgan warns Tesla stock could sink 60% in new note,worldnews,9,0,freediddy,2026-04-06 23:43:28
+47647788,The threat is comfortable drift toward not understanding what you're doing,worldnews,923,596,zaikunzhang,2026-04-06 23:43:41
+47663564,The frontline is like Terminator: fighting robots give Ukraine hope in war,worldnews,7,0,tanelpoder,2026-04-06 23:44:35
+47636765,Endian wars and anti-portability: this again?,worldnews,45,55,awilfox,2026-04-06 23:45:18
+47653036,Satellite firm Planet Labs to indefinitely withold Iran war imagery,worldnews,41,12,anigbrowl,2026-04-06 23:45:32
+47596739,Mercor says it was hit by cyberattack tied to compromise LiteLLM,worldnews,151,45,jackson-mcd,2026-04-06 23:46:03
+47656682,Winners of the 2026 Kokuyo Design Awards,worldnews,52,16,zdw,2026-04-06 23:46:04
+47615002,Qwen3.6-Plus: Towards real world agents,worldnews,591,209,pretext,2026-04-06 23:46:08
+47645817,How Pope Leo is pushing back on divine justification of war,worldnews,75,41,1659447091,2026-04-06 23:46:24
+47627419,The Axios supply chain attack used individually targeted social engineering,worldnews,47,11,cmitsakis,2026-04-06 23:47:09
+47625311,Bun: cgroup-aware AvailableParallelism / HardwareConcurrency on Linux,worldnews,45,24,tosh,2026-04-06 23:47:35
+47650273,"Meta, Google under attack as court cases bypass 30-year-old legal shield",worldnews,18,10,1vuio0pswjnm7,2026-04-06 23:47:36
+47615756,Renewables reached nearly 50% of global electricity capacity last year,worldnews,296,148,Growtika,2026-04-06 23:47:49
+47651140,Ask HN: Where are all the disruptive software that AI promised?,worldnews,18,17,p-o,2026-04-06 23:48:19
+47644934,"Delve claiming that whistleblower was part of a ""targeted cyberattack""",worldnews,6,2,rrvsh,2026-04-06 23:48:43
+47624317,New Rowhammer attacks give complete control of machines running Nvidia GPUs,worldnews,132,10,01-_-,2026-04-06 23:49:09
+47653816,UK intelligence censored report on global warming and homeland security,worldnews,97,55,ewidar,2026-04-06 23:49:16
+47617217,Show HN: I tested 15 free AI models at building real software on a $25/year VPS,worldnews,36,7,j0rg3,2026-04-06 23:49:21
+47618221,The Australian government has announced gambling advertising reforms,worldnews,133,101,gostsamo,2026-04-06 23:50:05
+47648102,Every dependency you add is a supply chain attack waiting to happen,worldnews,8,0,birdculture,2026-04-06 23:50:18
+47616157,Software never had a soul,worldnews,20,17,firloop,2026-04-06 23:50:50
+47664186,"Battle for Wesnoth: open-source, turn-based strategy game",sports,25,6,akyuu,2026-04-06 23:51:37
+47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,243,158,keepamovin,2026-04-06 23:52:00
+47637377,LÖVE: 2D Game Framework for Lua,sports,386,199,cl3misch,2026-04-06 23:52:04
+47662682,Tattoo ink induces inflammation and alters the immune response to vaccination,sports,12,0,ryan_j_naughton,2026-04-06 23:53:15
+47639727,"When legal sports betting surges, so do Americans' financial problems",sports,220,143,pseudolus,2026-04-06 23:55:01
+47644726,"Power-washing, pool-cleaning and mowing – playing games about mundane jobs",sports,24,4,andsoitis,2026-04-06 23:55:17
+47609564,Steam on Linux Use Skyrocketed Above 5% in March,sports,782,365,hkmaxpro,2026-04-06 23:55:44
+47633676,"Extra usage credit for Pro, Max, and Team plans",sports,64,61,angst,2026-04-06 23:56:08
+47641615,Sopwith – 1984 Game (2000),sports,97,42,elvis70,2026-04-06 23:56:20
+47650234,Panorama – AI that finds your team's workflows and hidden structures,sports,6,1,bryantwolf,2026-04-06 23:57:01
+47642552,Nandgame – Build a Computer from Scratch,sports,8,0,Vortigaunt,2026-04-06 23:59:13
+47651019,PS3 emulator makes Cell CPU breakthrough that improves performance in all games,sports,9,0,gloxkiqcza,2026-04-07 00:00:21
+47623053,"Show HN: Minimal Brain Teaser Web Game (Handcrafted, No AI)",sports,25,14,arttaboi,2026-04-07 00:00:25
+47632901,Sandbox Strategy Game for AI,sports,6,0,Stefan_Golas,2026-04-07 00:01:30
+47602986,Show HN: Real-time dashboard for Claude Code agent teams,sports,76,28,simple10,2026-04-07 00:01:43
+47656303,Case study: recovery of a corrupted 12 TB multi-device pool,science,112,59,salt4034,2026-04-07 00:03:00
+47650502,Computational Physics (2nd Edition) (2025),science,169,20,teleforce,2026-04-07 00:03:15
+47648404,My Google Workspace account suspension,science,360,213,zenincognito,2026-04-07 00:04:15
+47629485,A case study in testing with 100+ Claude agents in parallel,science,65,51,thejash,2026-04-07 00:05:06
+47611993,VR Realizes the Cyberspace Metaphor,science,17,17,dryadin,2026-04-07 00:06:31
+47604155,SpaceX files to go public,science,398,576,nutjob2,2026-04-07 00:07:39
+47648226,SpaceX and OpenAI: The Mega IPO Grift [video],science,26,10,throw0101c,2026-04-07 00:08:35
+47632504,"""Cognitive surrender"" leads AI users to abandon logical thinking, research finds",science,99,42,Bender,2026-04-07 00:09:26
+47645926,The Spaceballs sequel will be released in April next year,science,8,1,WaitWaitWha,2026-04-07 00:11:18
+47645240,SpaceX Pushes Back Crucial Starship Test Launch,science,14,11,bookmtn,2026-04-07 00:11:48
+47656678,"Musk asks SpaceX IPO banks to buy Grok AI subscriptions, NYT reports",science,10,0,1vuio0pswjnm7,2026-04-07 00:12:01
+47660853,Book review: There is no antimemetics division,entertainment,126,83,ibobev,2026-04-07 00:13:17
+47652322,Music for Programming,entertainment,313,158,merusame,2026-04-07 00:14:12
+47655392,Show HN: I made a YouTube search form with advanced filters,entertainment,297,189,nevernothing,2026-04-07 00:14:18
+47655268,"Show HN: Modo – I built an open-source alternative to Kiro, Cursor, and Windsurf",entertainment,91,18,mohshomis,2026-04-07 00:14:22
+47659363,"Show HN: I replaced Google Analytics with my own tool – no cookies, <1KB script",entertainment,10,4,VictorChanet,2026-04-07 00:14:40
+47658617,Show HN: I just built a MCP Server that connects Claude to all your wearables,entertainment,11,11,anton_salcher,2026-04-07 00:14:44
+47646504,Show HN: OsintRadar – Curated directory for osint tools,entertainment,77,9,lexalizer,2026-04-07 00:15:09
+47642601,Show HN: M. C. Escher spiral in WebGL inspired by 3Blue1Brown,entertainment,171,28,laszlokorte,2026-04-07 00:15:13
+47645025,Show HN: Contrapunk – Real-time counterpoint harmony from guitar input,entertainment,116,54,waveywaves,2026-04-07 00:15:23
+47645432,Introduction to Computer Music (2009) [pdf],entertainment,227,79,luu,2026-04-07 00:15:43
+47613118,Show HN: I built a small app for FSI German Course,entertainment,53,15,syedmsawaid,2026-04-07 00:15:57
+47656608,Show HN: Multi-agent coding assistant with a sandboxed Rust execution engine,entertainment,10,2,chrismeurer,2026-04-07 00:16:21
+47625952,Show HN: I built a frontpage for personal blogs,entertainment,775,194,ramkarthikk,2026-04-07 00:16:26
+47653471,"Musician says AI company is cloning her music, filing claims against her",entertainment,115,19,lando2319,2026-04-07 00:16:37
+47624645,Show HN: Apfel – The free AI already on your Mac,entertainment,732,152,franze,2026-04-07 00:16:47
+47639779,"Show HN: sllm – Split a GPU node with other developers, unlimited tokens",entertainment,183,89,jrandolf,2026-04-07 00:17:03
+47655078,Show HN: Mdarena – Benchmark your Claude.md against your own PRs,entertainment,22,4,hudsongr,2026-04-07 00:17:31
