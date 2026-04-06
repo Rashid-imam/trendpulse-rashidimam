@@ -2,81 +2,85 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import os
 
-def create_visualizations():
-    # --- Step 1: Loading the Data ---
-    # We are using 'trends_analysed.csv' because it has the popularity flag 
-    # and engagement scores we calculated in Task 3.
-    print("Reading the analysed data file...")
+def create_final_dashboard():
+    # --- Step 1: Loading our hard-earned data ---
+    # We use 'trends_analysed.csv' because it has all the extra columns 
+    # like 'is_popular' and 'engagement' from Task 3.
+    print("Loading the analysed data for the final dashboard...")
     file_path = 'data/trends_analysed.csv'
     
     if not os.path.exists(file_path):
-        print("Wait! 'trends_analysed.csv' is missing. Please run Task 3 first.")
+        print("Wait! The analysed CSV is missing. Run Task 3 first!")
         return
         
     df = pd.read_csv(file_path)
 
-    # Creating a folder named 'outputs' to save our charts (as required)
+    # Making sure we have a folder to save our beautiful charts
     if not os.path.exists('outputs'):
         os.makedirs('outputs')
-        print("Created 'outputs' folder for saving charts.")
+        print("Created 'outputs' folder.")
 
-    # --- CHART 1: Bar Chart (Stories per Category) ---
-    # This chart helps us see which topic is most discussed on HackerNews.
-    plt.figure(figsize=(10, 6))
-    category_counts = df['category'].value_counts()
-    
-    # We use skyblue color to keep it clean and professional
-    category_counts.plot(kind='bar', color='skyblue', edgecolor='black')
-    
-    plt.title('How many stories do we have in each category?', fontsize=14)
-    plt.xlabel('Category Name', fontsize=12)
-    plt.ylabel('Number of Stories', fontsize=12)
-    plt.xticks(rotation=45) # Tilting names so they don't overlap
-    plt.tight_layout() # Adjusts spacing automatically
-    plt.savefig('outputs/category_bar_chart.png') 
-    print("1. Bar chart saved in 'outputs' folder.")
+    # --- Step 2: Setting up the Dashboard Grid ---
+    # We are creating a 2x2 grid so all 4 charts fit on one screen (Bonus Requirement)
+    fig, axes = plt.subplots(2, 2, figsize=(16, 12))
+    fig.suptitle('TrendPulse: HackerNews Analytics Dashboard', fontsize=22, fontweight='bold', color='darkblue')
 
-    # --- CHART 2: Histogram (Distribution of Scores) ---
-    # This shows the frequency of scores. Most stories usually have lower scores, 
-    # while a few 'viral' ones have very high scores.
-    plt.figure(figsize=(10, 6))
-    plt.hist(df['score'], bins=20, color='lightgreen', edgecolor='black')
-    
-    plt.title('Score Distribution: How viral are these stories?', fontsize=14)
-    plt.xlabel('Upvote Score Range', fontsize=12)
-    plt.ylabel('Frequency (Number of Stories)', fontsize=12)
-    plt.tight_layout()
-    plt.savefig('outputs/score_histogram.png')
-    print("2. Histogram saved in 'outputs' folder.")
+    # --- CHART 1: Top 10 Stories (Horizontal Bar) ---
+    top_10 = df.nlargest(10, 'score')
+    axes[0, 0].barh(top_10['title'].str[:35] + '...', top_10['score'], color='orange', edgecolor='black')
+    axes[0, 0].set_title('Top 10 Most Viral Stories (By Score)', fontweight='bold')
+    axes[0, 0].set_xlabel('Upvote Score')
+    axes[0, 0].invert_yaxis() # This puts the #1 story at the very top
 
-    # --- CHART 3: Scatter Plot (Score vs Comments) ---
-    # Here we show the relationship between Upvotes and Comments.
-    # CRITICAL: Using different colors for Popular vs Normal stories.
-    plt.figure(figsize=(10, 6))
-    
-    # Separating the data into two groups based on our analysis in Task 3
+    # --- CHART 2: Category Distribution (Vertical Bar) ---
+    # Showing how many stories we found in each topic like Tech, Science, etc.
+    cat_counts = df['category'].value_counts()
+    axes[0, 1].bar(cat_counts.index, cat_counts.values, color='skyblue', edgecolor='black')
+    axes[0, 1].set_title('Stories Count per Category', fontweight='bold')
+    axes[0, 1].set_ylabel('Number of Stories')
+    axes[0, 1].tick_params(axis='x', rotation=25) # Tilting names so they don't overlap
+
+    # --- CHART 3: Popularity Scatter Plot (Colored) ---
+    # Requirement: Different colors for Popular (Red) vs Normal (Gray) stories.
     popular_ones = df[df['is_popular'] == True]
     normal_ones = df[df['is_popular'] == False]
     
-    # Plotting Normal stories in Blue and Popular ones in Red to highlight them
-    plt.scatter(normal_ones['score'], normal_ones['num_comments'], 
-                color='blue', label='Normal Stories', alpha=0.6, s=50)
+    axes[1, 0].scatter(normal_ones['score'], normal_ones['num_comments'], color='gray', label='Normal', alpha=0.4)
+    axes[1, 0].scatter(popular_ones['score'], popular_ones['num_comments'], color='red', label='Popular', alpha=0.8, s=100)
     
-    plt.scatter(popular_ones['score'], popular_ones['num_comments'], 
-                color='red', label='Popular Stories (Above Average)', alpha=0.8, s=80)
-    
-    plt.title('Relationship: Scores vs Comments', fontsize=14)
-    plt.xlabel('Upvote Score', fontsize=12)
-    plt.ylabel('Number of Comments', fontsize=12)
-    plt.legend() # This adds the box explaining what Red and Blue mean
-    plt.grid(True, linestyle='--', alpha=0.5) # Adding a light grid for better reading
-    plt.tight_layout()
-    plt.savefig('outputs/popularity_scatter_plot.png')
-    print("3. Scatter plot saved in 'outputs' folder.")
+    axes[1, 0].set_title('Engagement: Score vs Comments', fontweight='bold')
+    axes[1, 0].set_xlabel('Upvote Score')
+    axes[1, 0].set_ylabel('Number of Comments')
+    axes[1, 0].legend() # Shows what Red and Gray colors mean
+    axes[1, 0].grid(True, linestyle='--', alpha=0.5)
 
-    # --- Final Step: Opening the Result ---
-    print("\nAll tasks completed! Check the 'outputs' folder for your PNG files.")
-    plt.show() # This pops up the charts on your screen
+    # --- CHART 4: Key Analysis Summary (Text Box) ---
+    # Instead of a 4th graph, we show a professional summary box for better 'Dashboard' feel.
+    axes[1, 1].axis('off') # Hiding the grid lines for this section
+    
+    # Calculating some quick numbers to show off our analysis skills
+    summary_text = (
+        f"📊 --- ANALYSIS SUMMARY ---\n\n"
+        f"Total Stories Processed : {len(df)}\n"
+        f"Average Story Score     : {df['score'].mean():.1f}\n"
+        f"Most Popular Category   : {cat_counts.idxmax()}\n"
+        f"Total User Engagement   : {df['num_comments'].sum()} comments\n"
+        f"Viral Stories Highlighted : {len(popular_ones)}"
+    )
+    
+    # Adding the text box in the middle of the bottom-right section
+    axes[1, 1].text(0.5, 0.5, summary_text, ha='center', va='center', fontsize=14, 
+                    fontweight='bold', color='darkred',
+                    bbox=dict(facecolor='lightyellow', alpha=0.7, boxstyle='round,pad=1'))
+    axes[1, 1].set_title('Key Performance Indicators (KPIs)', fontweight='bold')
+
+    # --- Step 3: Final Touches & Saving ---
+    plt.tight_layout(rect=[0, 0.03, 1, 0.95]) # Adjusting space for the main title
+    plt.savefig('outputs/combined_dashboard.png')
+    print("Success! Dashboard saved as 'outputs/combined_dashboard.png'")
+    
+    # This will open a window showing your beautiful work!
+    plt.show()
 
 if __name__ == "__main__":
-    create_visualizations()
+    create_final_dashboard()
